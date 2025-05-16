@@ -1,0 +1,89 @@
+:root {
+  --tj-ff-body: 'DM Sans', sans-serif;
+  --tj-ff-heading: 'Koulen', sans-serif;
+  --tj-ff-heading-2: 'Space Grotesk', sans-serif;
+  /* --tj-ff-fontawesome: "Font Awesome 6 Pro"; */
+  --tj-fw-normal: normal;
+  --tj-fw-thin: 100;
+  --tj-fw-elight: 200;
+  --tj-fw-light: 300;
+  --tj-fw-regular: 400;
+  --tj-fw-medium: 500;
+  --tj-fw-sbold: 600;
+  --tj-fw-bold: 700;
+  --tj-fw-ebold: 800;
+  --tj-fw-black: 900;
+  --tj-fs-body: 18px;
+  --tj-fs-h1: 130px;
+  --tj-fs-h2: 80px;
+  --tj-fs-h3: 60px;
+  --tj-fs-h4: 40px;
+  --tj-fs-h5: 30px;
+  --tj-fs-h6: 20px;
+  --tj-color-common-white: #ffffff;
+  --tj-color-common-black: #000000;
+  --tj-color-heading-primary: #0A0E1A;
+  --tj-color-text-body: #57595C;
+  --tj-color-theme-primary: #D3FF2E;
+  --tj-color-theme-secondary: #F5F6F0;
+  --tj-color-theme-bg: #0A0E1A;
+  --tj-color-theme-bg-2: #EEEFEA;
+  --tj-color-theme-bg-3: #0B2A99;
+  --tj-color-theme-bg-4: #061E72;
+  --tj-color-theme-bg-5: #F4F1EC;
+  --tj-color-grey-1: #B1B4BA;
+  --tj-color-grey-2: #57595C;
+  --tj-color-grey-3: #0EB185;
+  --tj-color-grey-4: #FF6928;
+  --tj-color-grey-5: #6CF3D4;
+  --tj-color-grey-6: #FDB2FF;
+  --tj-color-grey-7: #FFDB80;
+  --tj-color-grey-8: #EEEFEA;
+  --tj-color-grey-9: #BCC1D2;
+  --tj-color-grey-10: rgba(189, 193, 203, 0.1019607843);
+  --tj-color-grey-11: #9CC308;
+  --tj-color-grey-12: #515151;
+  --tj-color-grey-13: #F2F0F6;
+  --tj-color-grey-14: #9CC308;
+  --tj-color-grey-15: #FF4D4E;
+  --tj-color-grey-16: #FEE5FF;
+  --tj-color-grey-17: #FED8FF;
+  --tj-color-grey-18: #87FAA7;
+  --tj-color-grey-19: #F8BDEB;
+  --tj-color-grey-20: #EEEFEA;
+  --tj-color-grey-21: #FFADAD;
+  --tj-color-grey-22: #FF6162;
+  --tj-color-grey-23: #CDC6F8;
+  --tj-color-grey-24: #1E212C;
+  --tj-color-extra-1: #fdd462;
+  --tj-color-extra-2: #e3e2ac;
+  --tj-color-extra-3: #fe6986;
+  --tj-color-extra-4: #ffc5b7;
+  --tj-color-border-1: #D9D9D9;
+  --tj-color-border-2: #E1E1E1;
+  --tj-color-border-3: #E4E7EC;
+  --tj-color-border-4: #E5E2E9;
+  --tj-color-border-5: #515151;
+  --tj-color-border-6: #D0D4DC;
+  --tj-color-border-7: #D3D0CB;
+  
+}
+
+body{
+  /* max-width: 1420px;
+  overflow: hidden;
+  justify-self: center; */
+  margin: 0px;
+  padding: 0px;
+}
+html {
+  scroll-behavior: auto; 
+}
+body {
+  overflow-x: hidden; 
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

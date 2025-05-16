@@ -1,0 +1,210 @@
+.main-exc{
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center
+}
+.exclusivefeatures-main{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+.ef-subtitle{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    color: #57595C;
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 600;
+}
+.ef-title{
+    text-align: center;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    font-size: 45px;
+    margin-top: 10px;
+}
+.ef-cards{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-content: center;
+    align-items: center;
+}
+.ef-card{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #57595C;
+    border-radius: 20px;
+    width: 23%;
+}
+.ef-btn-img{
+    width: 30px;
+
+}
+.ef-btn{
+    cursor: pointer;
+    border: 1px solid #57595C;
+    border-radius: 20px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.ef-image{
+    
+        width: 70px;
+        height: 70px;
+        margin-top: 40px;
+        margin-bottom: 20px;
+}
+.ef-title-s{
+    
+    font-size: 22px;
+    font-weight: var(--tj-fw-bold);
+    font-family: var(--tj-ff-heading-2);
+    text-transform: uppercase;
+    line-height: 1.4;
+    margin: 0px;
+    text-align: center;
+}
+.ef-content{
+    text-align: center;
+    font-size: 18px;
+    color: #57595C;
+    font-weight: normal;
+    font-family: "DM Sans";
+    line-height: 1.6;
+   
+}
+
+
+@media screen and (max-width: 1240px){
+    .ef-cards{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-content: center;
+        align-items: center;
+    }
+    .ef-card{
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: center;
+        margin-top: 40px;
+        padding: 20px;
+        border: 1px solid #57595C;
+        border-radius: 20px;
+        width: 31%;
+    }
+    
+.exclusivefeatures-main{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+}
+@media screen and (min-width: 680px) and (max-width: 975px){
+    .ef-cards{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-content: center;
+        align-items: center;
+    }
+    .ef-card{
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: center;
+        padding: 20px;
+        border: 1px solid #57595C;
+        border-radius: 20px;
+        width: 41%;
+    }
+}
+@media screen  and (min-width: 650px) and (max-width: 680px){
+    .exclusivefeatures-main{
+        padding-top: 80px;
+        padding-bottom: 80px;
+        padding-left: 20px;
+        padding-right: 20px;
+    
+    }
+    .ef-cards{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-content: center;
+        align-items: center;
+    }
+    .ef-card{
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: center;
+        padding: 20px;
+        border: 1px solid #57595C;
+        border-radius: 20px;
+        width: 38%;
+    }
+}
+
+@media screen and (max-width: 650px){
+    .ef-title{
+        text-align: center;
+        font-family: var(--tj-ff-heading-2);
+        font-weight: var(--tj-fw-bold);
+        text-transform: uppercase;
+        font-size: 32px;
+        margin-top: 10px;
+    }
+   
+    .exclusivefeatures-main{
+        padding-top: 50px;
+        padding-bottom: 0px;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    
+    }
+    .ef-cards{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-content: center;
+        align-items: center;
+    }
+    .ef-card{
+        display: flex;
+        flex-direction: column;
+        align-content: center;
+        align-items: center;
+        padding: 20px;
+        border: 1px solid #57595C;
+        border-radius: 20px;
+        width: 100% !important;
+    }
+}

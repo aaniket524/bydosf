@@ -1,0 +1,293 @@
+.main-team{
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center
+}
+.team-main{
+padding: 80px;
+}
+.team-subtitle{
+    text-align: center;
+    /* gap: 7px; */
+    font-size: 16px;
+    line-height: 1;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0px;
+    color: var(--tj-color-text-body);
+    font-family: var(--tj-ff-body);
+}
+.team-title{
+    text-align: center;
+    font-size: 45px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.2;
+    margin-top: 15px;
+    width: 100%;
+}
+.team{
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%; */
+}
+.team-container{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    width: 100% ; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 20px;
+    /* flex-wrap: wrap; */
+}
+.team-card{
+    width: 23%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center; */
+    border-radius: 10px;
+    border: 1px solid #dadada;
+    padding-bottom: 30px;
+    background-color: #F5F6F0;
+   
+}
+.team-card-image{
+    border-radius: 5px;
+    padding: 10px;
+   
+}
+.team-img-wrapper{
+    overflow: hidden;
+    position: relative;   
+    border-radius: 10px;
+}
+.team-img {
+    border-radius: 5px;
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+    /* padding: 10px; */
+}
+.team-img-wrapper:hover .team-img {
+    transform: scale(1.05);
+  }
+.card-content{
+padding-left: 10px;
+
+padding-right: 20px;
+}
+.card-prof{
+    display: inline-block;
+    font-size: 15px;
+    color: var(--tj-color-heading-primary);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    background: var(--tj-color-theme-primary);
+    padding: 3px 15px;
+    margin-bottom: 5px;
+    font-family: var(--tj-ff-body);
+    margin-top: 0px;
+}
+.card-name{
+    margin-top: 0px;
+    font-size: 22px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    padding-top: 10px;
+    padding-left: 5px;
+    margin-bottom: 0;
+}
+
+.share-icon {
+
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background-color: #fff;
+    color: var(--tj-color-heading-primary);
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    transition: all 0.3s ease;
+    font-size: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .social-overlay {
+    position: absolute;
+    bottom: 90px;
+    right: 15px;
+    background-color: #fff;
+    color: var(--tj-color-heading-primary);
+    width: 53px;
+    height: auto; /* Let content decide height */
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertical centering */
+    align-items: center; /* Horizontal centering */
+    z-index: 2;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: translateY(10px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 0; /* Vertical padding for spacing */
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    /* width: 50px;
+    height: 50px; */
+}
+
+
+  .faicons{
+    color: black;
+    font-size: 22px;
+    align-items: center;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    background-color: rgb(233, 233, 233);
+    border-radius: 50%;
+    padding: 10px;
+    border: 1px solid rgb(233, 233, 233);
+
+  }
+  .faicons:hover{
+    color: black;
+    font-size: 22px;
+    align-items: center;
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    align-self: center;
+    background-color:#d3ff2e;
+    border-radius: 50%;
+    padding: 10px;
+    border: 1px solid black;
+  }
+  /* Hide social icons initially */
+  .social-overlay {
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.4s ease;
+    flex-wrap: wrap;
+  }
+  
+  .share-wrapper:hover .social-overlay {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  @media screen and (max-width: 1270px){
+    .team-main{
+        padding: 80px 40px;
+        }
+    .team-title{
+        text-align: center;
+        font-size: 40px;
+    }
+    .team-container{
+        padding-top: 30px;
+        padding-bottom: 30px
+    }
+    .card-name{
+        margin-top: 0px;
+        font-size: 20px;
+    }
+  }
+@media screen and (min-width: 900px) and (max-width: 1000px){
+    .team-main{
+        padding: 80px 20px;
+        }
+    .team-title{
+        text-align: center;
+        font-size: 40px;
+    }
+    .team-container{
+        padding-top: 30px;
+        padding-bottom: 30px
+    }
+    .card-name{
+        margin-top: 0px;
+        font-size: 18px;
+    }
+}
+@media screen  and (min-width: 540px) and (max-width: 900px){
+    .team-main{
+        padding: 80px 20px;
+        }
+    .team-title{
+        text-align: center;
+        font-size: 40px;
+    }
+    .team-container{
+        flex-wrap: wrap;
+        padding-top: 30px;
+        padding-bottom: 30px
+    }
+    .card-name{
+        margin-top: 0px;
+        font-size: 22px;
+    }
+    
+    .team-card{
+        width: 48% !important;
+        padding-bottom: 20px;
+    }
+}
+@media screen and (max-width: 540px){
+    .team-main{
+        padding: 80px 20px;
+        padding-bottom: 40px;
+        }
+    .team-title{
+        text-align: center;
+        font-size: 32px;
+    }
+    .team-container{
+        flex-wrap: wrap;
+        padding-top: 30px;
+        padding-bottom: 30px
+    }
+    .card-name{
+        margin-top: 0px;
+        font-size: 22px;
+    }
+    
+    .team-card{
+        width: 100% !important;
+        padding-bottom: 20px;
+    }
+}

@@ -1,0 +1,215 @@
+.main-vision{
+    max-width: 1420px;
+    overflow: hidden;
+    margin: 0 auto;
+    justify-self: center
+}
+.vision-main{
+    padding: 80px;
+    padding-top: 40px;
+}
+.vision{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    /* padding: 20px; */
+}
+.vision-container1{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    padding: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-radius: 10px 0px 0px 10px;
+   
+
+    background: #D3FF2E;
+}
+.certifieds{
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    color: var(--tj-color-heading-primary);
+    margin-top: 0px;
+    line-height: 1.2;
+    font-size: var(--tj-fs-h5);
+    margin-bottom: 0;
+}
+.missions{
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    color: white;
+    margin-top: 0px;
+    line-height: 1.2;
+    font-size: var(--tj-fs-h5);
+    margin-bottom: 0;
+}
+.certi-icon{
+    font-size: 20px;
+    cursor: pointer;
+    /* border: 1px solid black;
+    border-radius: 50%;
+    padding: 20px; */
+    rotate: 320deg;
+}
+
+.certi-icons{
+    border: 1px solid black;
+    color: black;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    /* padding: 20px; */
+}
+.mission-icons{
+    border: 1px solid white;
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    /* padding: 20px; */
+}
+.mission-icon{
+    font-size: 20px;
+    
+    rotate: 315deg;
+}
+.vision-container2{
+    padding: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0B2A99;
+    border-radius: 0px 10px 10px 0px;
+}
+@media screen and (max-width: 1270px){}
+@media screen and (max-width: 1000px){
+    .vision-main{
+        padding: 40px 20px;
+    }
+    .vision{
+        display: block;
+        justify-content: center;
+        border-radius: 10px;
+        /* padding: 20px; */
+    }
+    .vision-container1{
+        width: 100%;
+        display: flex;
+        
+        justify-content: space-between;
+        align-items: center;
+       
+        padding: 40px;
+        padding-left: 40px;
+        padding-right: 40px;
+        border-radius: 10px 0px 0px 10px;
+       
+    
+        background: #D3FF2E;
+    }
+    .certifieds{
+        font-family: var(--tj-ff-heading-2);
+        font-weight: var(--tj-fw-bold);
+        text-transform: uppercase;
+        color: var(--tj-color-heading-primary);
+        margin-top: 0px;
+        line-height: 1.2;
+        font-size: var(--tj-fs-h5);
+        margin-bottom: 0;
+    }
+    .missions{
+        font-family: var(--tj-ff-heading-2);
+        font-weight: var(--tj-fw-bold);
+        text-transform: uppercase;
+        color: white;
+        margin-top: 0px;
+        line-height: 1.2;
+        font-size: var(--tj-fs-h5);
+        margin-bottom: 0;
+    }
+    .certi-icon{
+        font-size: 20px;
+        border: 1px solid black;
+        border-radius: 50%;
+        padding: 20px;
+        rotate: 320deg;
+    }
+    .mission-icon{
+        font-size: 20px;
+        border: 1px solid white;
+        color: white;
+        border-radius: 50%;
+        padding: 20px;
+        rotate: 320deg;
+    }
+    .vision-container2{
+        padding: 40px;
+        padding-left: 40px;
+        padding-right: 40px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0B2A99;
+        border-radius: 0px 0px 10px 10px;
+    }
+}
+@media screen  and (min-width: 500px) and (max-width: 850px){}
+@media screen and (max-width: 500px){
+    .certi-icon{
+        font-size: 20px;
+        cursor: pointer;
+       border: none;
+       padding: 0px;
+        rotate: 320deg;
+    }
+    
+    .certi-icons{
+        border: none;
+        /* color: black; */
+        border-radius: 50%;
+        width: 50px;
+        height: 45px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        /* padding: 20px; */
+    }
+    .mission-icons{
+        border: none;
+        color: white !important;
+        border-radius: 50%;
+        /* width: 50px;
+
+        height: 45px; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        /* padding: 20px; */
+    }
+    .mission-icon{
+        font-size: 20px !important;
+        color: white;
+        border: none;
+        padding: 0px;
+        rotate: 315deg;
+    }
+}

@@ -1,0 +1,88 @@
+.main-copyright{
+    background-color: #0E2575;
+   
+
+}
+.maxx{
+    padding-left: 80px;
+    padding-right: 80px;
+    border-top: 1px solid rgba(255, 255, 255, 0.178);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center;
+    width: 100%; 
+    margin: 0 auto; 
+    overflow: hidden;
+    
+    
+}
+.copyright{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+}
+.cpyright-logo{
+    width: 150px;
+    height: 44px;
+}
+.copyright-txt{
+    text-align: center;
+    font-size: 17px;
+    color: var(--tj-color-grey-1);
+    font-weight: var(--tj-fw-medium);
+    font-family: var(--tj-ff-body);
+
+}
+.follow-copy{
+    color: var(--tj-color-common-white);
+    font-size: 14px;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    font-family: var(--tj-ff-body);
+}
+.copyright-inner3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 10px;
+}
+.foot-icons{
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 10px;
+}
+.fafaicon{
+    color: white;
+    font-size: 20px;
+}
+
+/* @media screen and (max-width: 1270px){}
+@media screen and (min-width: 850px) and (max-width: 1000px){}
+@media screen  and (min-width: 500px) and (max-width: 850px){} */
+@media screen and (max-width: 791px){
+    .copyright{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+    .copyright-inner3{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        gap: 10px;
+        padding-top: 10px;
+    }
+}

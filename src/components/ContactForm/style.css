@@ -1,0 +1,283 @@
+.main-contactform{
+
+}
+.contactform-main{
+    padding: 80px;
+    box-sizing: border-box;
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center;     
+    margin: 0 auto; 
+}
+.contact-form-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.contact-images{
+    width: 40%;
+}
+.contactform {
+  width: 55%; 
+}
+.contact-img{
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+}
+
+.form-subtitle{
+   
+    text-transform: uppercase;
+    color: #57595C;
+    font-size: 16px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.form-title{
+    font-size: 45px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    color:black;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.3;
+    margin-top: 0px;
+}
+
+.gogole{
+    margin-top: 120px;
+    margin-bottom: 40px;
+    /* border: 1px solid #57595C;
+    border-radius: 10px; */
+}
+iframe{
+    border-radius: 10px;
+    width: 100%;
+    height: 600px;
+}
+
+.form-detials textarea{
+    padding-top: 10px;
+    width:93%;
+    height: 130px;
+    
+  
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 17px 20px;
+    background: transparent;
+    border-radius: 10px;
+    border: 1.5px solid var(--tj-color-border-1);
+    font-family: var(--tj-ff-body);
+
+}
+.form-fields{
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-end;
+    /* align-items: center; */
+    /* align-content: center; */
+}
+.form-detials input:focus,
+.form-detials textarea:focus {
+    outline: none;      
+    border: 1.5px solid var(--tj-color-border-1);    box-shadow: none;     
+}
+.form-detials input{
+    width:93%;
+    font-family: var(--tj-ff-body);
+
+    font-size: 15px;
+    text-transform: uppercase;
+    padding: 17px 20px;
+    background: transparent;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1.5px solid var(--tj-color-border-1);
+}
+.error, .error-msg {
+    color: red;
+    font-size: .9rem;
+    margin-top: 14px;
+    margin-bottom: 0px;
+    font-family: var(--tj-ff-body);
+  }.success-msg {
+    color: green;
+    font-size: 1rem;
+    margin-top: 20px;
+    margin-bottom: 0px;
+    font-family: var(--tj-ff-body);
+}
+
+
+.form-submission{
+    padding-top: 40px;
+}
+.submitbtn{
+    background-color: var(--tj-color-theme-primary);
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    border: 1px solid var(--tj-color-heading-primary);
+    border-radius: 10px;
+    padding: 19px 30px 17px;
+    text-align: center;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out 0s;
+    line-height: 1;
+    z-index: 1;
+}
+.fafaicons{
+    rotate: 320deg;
+   align-self: center;
+   /* padding-top: 1px; */
+}
+
+@media screen and (max-width: 1170px){
+    .contactform-main{
+        padding: 80px 40px;
+        box-sizing: border-box;
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;     
+        margin: 0 auto; 
+    }
+    .contact-form-container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+    
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .contact-images{
+        width: 40%;
+    }
+    .contactform {
+      width: 55%; 
+    }
+    .form-title{
+        font-size: 40px;
+    }
+}
+@media screen and (min-width: 850px) and (max-width: 1000px){
+    .contactform-main{
+        padding: 80px 20px;
+        box-sizing: border-box;
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;     
+        margin: 0 auto; 
+    }
+    .contact-form-container{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+    
+        gap: 0px;
+        flex-wrap: wrap;
+    }
+    .contact-images{
+        width: 40%;
+    }
+    .contactform {
+      width: 55%; 
+    }
+    .form-title{
+        font-size: 40px;}
+}
+@media screen  and (min-width: 500px) and (max-width: 850px){
+    .contactform-main{
+        padding: 80px 40px;
+        box-sizing: border-box;
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;     
+        margin: 0 auto; 
+    }
+    .contact-form-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+    
+        gap: 0px;
+        flex-wrap: wrap;
+    }
+    .contact-images{
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .contactform {
+      width: 100%; 
+    }
+    .form-title{
+        font-size: 40px;}
+}
+@media screen and (max-width: 500px){
+    .contactform-main{
+        padding: 80px 20px;
+        box-sizing: border-box;
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;     
+        margin: 0 auto; 
+    }
+    .contact-form-container{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+    
+        gap: 0px;
+        flex-wrap: wrap;
+    }
+    .contact-images{
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .contactform {
+      width: 100%; 
+    }
+    .form-title{
+        font-size: 32px;}
+        .form-detials input{
+            width:100%;
+            font-family: var(--tj-ff-body);
+        
+            font-size: 15px;
+            text-transform: uppercase;
+            padding: 17px 20px;
+            background: transparent;
+            margin-top: 15px;
+            border-radius: 10px;
+            border: 1.5px solid var(--tj-color-border-1);
+        }
+        .form-detials textarea{
+            padding-top: 10px;
+            width:100%;
+            height: 130px;
+            
+          
+            font-size: 15px;
+            text-transform: uppercase;
+            padding: 17px 20px;
+            background: transparent;
+            border-radius: 10px;
+            border: 1.5px solid var(--tj-color-border-1);
+            font-family: var(--tj-ff-body);
+        
+        }
+}

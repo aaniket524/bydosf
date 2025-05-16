@@ -1,0 +1,204 @@
+.main-servicesection{
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center
+}
+.servicesection-main{
+    padding: 80px;
+    padding-top: 40px;
+    padding-bottom: 0px;
+}
+.servicesection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    width: 100%;
+    padding-top: 40px;
+}
+.service-card{
+    width: 32%;
+}
+.service-main-icon{
+    border-radius: 10px;
+    background-color: #D3FF2E;
+    width: 85px;
+    height: 85px;
+}
+.service-main-icon-img{
+    padding: 10px;
+    width: 100%;
+    /* rotate: -30deg; */
+}
+
+.service-main-img{
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+.service-main-content{
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+   top: -65px;
+    opacity: 1;
+    z-index: 10;
+    position: relative;
+    content: '';
+}
+.service-main-icon{
+    margin-left: 15px;
+    top: -40px;
+    opacity: 1;
+    z-index: 10;
+    position: relative;
+    content: '';
+}
+.service-main-content-inner{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 20px;
+    align-items: center;
+    align-content: center;
+    margin-top: -30px;
+}
+.service-naame a{
+    font-size: 22px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-decoration: none;
+    color: #242424;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.service-naame{
+    font-size: 22px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    /* margin-top: 10px; */
+}
+.service-redirect-cons{
+    transition: all 0.4s ease; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid  rgba(228, 232, 235, 0.897);
+    background-color: rgba(228, 232, 235, 0.897)
+    
+}
+.service-redirect-cons:hover{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid  black;
+    background-color: #D3FF2E
+    
+}
+.service-redirect-icon{
+    color: #57595C;
+    font-size: 20px;
+    rotate: 320deg;
+}
+
+.service-main-image {
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+}
+
+
+.service-card:hover .service-main-img {
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+}
+
+
+.service-card:hover .service-main-icon-img {
+    transform: scaleX(-1);
+    transition: transform 0.5s ease;
+}
+
+.service-main-icon-img {
+    transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-redirect-cons {
+    border: 1px solid  black;
+    background-color: #D3FF2E;
+    transition: transform 0.4s ease;
+}
+
+.service-card .service-redirect-icon {
+    transition: transform 0.4s ease;
+}
+@media screen and (max-width: 1100px){
+    .servicesection-main{
+        padding: 40px 20px;
+        padding-bottom: 0px;
+    }
+    .service-card{
+        width: 49%;
+    }
+}
+@media screen and (min-width: 400px) and (max-width: 710px){
+    .servicesection-main{
+        padding: 40px 20px;
+        padding-bottom: 0px;
+    }
+    .service-card{
+       
+        width: 100%;
+    }.servicesection{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        align-content: center;
+        width: 100%;
+        padding-top: 20px;
+    }
+}
+
+@media screen and (max-width: 400px){
+    .servicesection-main{
+        padding: 40px 20px;
+        padding-bottom: 0px;
+    }
+    .service-card{
+        width: 100%;
+    }
+    .servicesection{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        align-content: center;
+        width: 100%;
+        padding-top: 20px;
+    }
+}

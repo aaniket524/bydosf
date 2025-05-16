@@ -1,0 +1,127 @@
+.projectscard-main {
+    padding: 80px;
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center  
+  }
+  
+  .projects-card {
+    column-count: 2;
+    column-gap: 30px;
+  }
+  .projectcard-content a{
+    text-decoration: none;
+  }
+  
+  .projectscard {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 0px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    background-color: #fff;
+  }
+  
+  .projectscard:hover {
+    transform: translateY(-10px);
+  }
+  
+  .projectcard-image {
+    overflow: hidden;
+    border-radius: 10px;
+    position: relative;
+  }
+  
+  .projectcard-img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+  }
+  
+  .projectscard:hover .projectcard-img {
+    transform: scale(1.1);
+  }
+  
+  .projectcard-content {
+    padding: 20px 25px;
+    color: black;
+  }
+  
+  .projectcard-categ {
+    font-size: 15px;
+    line-height: 1;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    font-family: var(--tj-ff-body);
+    color: var(--tj-color-text-body);
+  }
+  
+  .projectcard-title {
+    font-size: 35px;
+    font-family: var(--tj-ff-heading);
+    color: var(--tj-color-heading-primary);
+    margin-top: 0px;
+    font-weight: var(--tj-fw-regular);
+    line-height: 1.2;
+    margin-bottom: 0px;
+  }
+  
+  .projectcard-year {
+    font-size: 30px;
+    font-family: var(--tj-ff-heading);
+    font-weight: normal;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    color: var(--tj-color-text-body);
+  }
+  
+
+  @media screen and (max-width: 1270px){
+    .projectscard-main {
+      padding: 80px 40px;
+    }
+    
+    .projects-card {
+      column-count: 2;
+      column-gap: 30px;
+    }
+    
+  }
+  @media screen and (min-width: 850px) and (max-width: 1000px){
+    .projectscard-main {
+      padding: 80px 40px;
+    }
+    
+    .projects-card {
+      column-count: 2;
+      column-gap: 30px;
+    }
+    
+  }
+  @media screen  and (min-width: 500px) and (max-width: 850px){
+    .projectscard-main {
+      padding: 80px 20px;
+    }
+    
+    .projects-card {
+      column-count: 1;
+      column-gap: 30px;
+    }
+  }
+  @media screen and (max-width: 500px){
+    .projectscard-main {
+      padding: 80px 20px;
+    }
+    
+    .projects-card {
+      column-count: 1;
+      column-gap: 10px;
+    }
+    .projectcard-title {
+      font-size: 30px
+    }
+    .projectcard-year {
+      font-size: 25px;}
+  }

@@ -1,0 +1,25 @@
+.scrolltop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #0B2A99;
+    
+    color: white;
+    border: none;
+    border-radius: 50%;
+    
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 16px;
+    padding-right: 16px; 
+    cursor: pointer;
+    z-index: 1000;
+    scroll-behavior: smooth;
+  }
+  
+  .scrollicon {
+    font-size: 20px;
+    color: #D3FF2E;
+    rotate: -45deg;
+  }
+  

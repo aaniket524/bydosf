@@ -1,0 +1,31 @@
+.main-clients{
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center
+}
+.clients-main{
+    padding-top:50px;
+}
+.clients-title{
+    color: #FFFFFF;
+    font-family: "Space Grotesk", Sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1em;
+    text-align: center;
+    padding-bottom:20px;
+    position: relative;
+}
+
+.clients{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+@media screen and (max-width: 1270px){}
+@media screen and (min-width: 850px) and (max-width: 1000px){}
+@media screen  and (min-width: 500px) and (max-width: 850px){}
+@media screen and (max-width: 500px){}

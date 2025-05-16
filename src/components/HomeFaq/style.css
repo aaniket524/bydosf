@@ -1,0 +1,309 @@
+.main-homefaq{
+    background-color: #EAEDF1;
+
+    margin: 0 auto;
+}
+.homefaq-main{
+    max-width: 1420px;
+    /* overflow: hidden; */
+    justify-self: center;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 20px;
+    padding-bottom: 100px;
+
+    background-image: url('https://bydos.themejunction.net/wp-content/uploads/2025/01/h3-about-shape.png');
+    background-repeat: no-repeat;
+    background-position: left 65px bottom 190px;
+    background-size: 150px;
+}
+.homefaq{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.homefaq-icons{
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgb(238, 239, 234);
+    background: rgb(238, 239, 234);
+  
+}
+.homefaq-icons.active {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--tj-color-heading-primary);
+    background-color: var(--tj-color-theme-primary);
+  
+}
+.homefaq-subtitle{
+    font-size: 16px;
+    line-height: 1;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0px;
+    color: var(--tj-color-text-body);
+    font-family: var(--tj-ff-body);
+}
+.homefaq-title{
+    text-align: left;
+    font-size: 45px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.2;
+    margin-top: 15px;
+    width: 100%;
+}
+.homefaq-container1{
+ 
+    padding-top: 30px;
+    width: 48%;
+}
+.homefaq-intro{
+    position: sticky !important;
+    top: 11% !important;
+}
+.homefaq-image{
+    padding-top: 35px;
+    }
+.homefaq-img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.homefaq-container2{
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 48%;
+}
+.homefaq-container-content{
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 25px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+
+    background-color: white;
+    margin-top: 20px;
+}
+.homefaq-question{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    padding-top: 0px;
+    /* padding-bottom: 20px; */
+    width: 100%;
+}
+.homefaq-ques{
+   
+    margin: 0px;
+    font-size: 18px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-medium);
+    background-color: var(--tj-color-common-white);
+    position: relative;
+    color: var(--tj-color-heading-primary);
+    width: 100%;
+    text-align: left;
+    /* padding: 20px 45px 20px 25px; */
+    border-radius: 10px;
+    z-index: 1;
+}
+.homefaq-txt {
+    opacity: 0;
+    margin-bottom: -15px;
+    /* display: none;  */
+    /* */ /* Keep it or remove it based on your needs (see below) */
+    max-height: 0;
+    padding: 0 20px 0;
+    transition: opacity 0.3s ease-in-out, max-height 0.4s ease-in-out, padding 0.3s ease-in-out;
+    overflow: hidden;
+    color: #57595C;
+    line-height: 1.5;font-family: "DM Sans";
+    font-size: 18px;
+    
+  }
+  
+  .homefaq-txt.active {
+    
+    /* max-height: 500px; */
+    border-top: 1px solid #E4E7EC;
+    color: #57595C;
+    line-height: 1.5;
+    margin-bottom: 0;
+    text-align: initial;
+    font-family: "DM Sans";
+    font-size: 18px;
+    opacity: 1;
+    padding: 20px 20px 0px;
+    max-height: 100%;
+  }
+
+
+  @media screen and (max-width: 1270px){
+    .homefaq-main{
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;
+        padding-left: 40px;
+        padding-right: 40px;
+        padding-top: 20px;
+        padding-bottom: 100px;
+    
+        background-image: url('https://bydos.themejunction.net/wp-content/uploads/2025/01/h3-about-shape.png');
+        background-repeat: no-repeat;
+        background-position: left 25px bottom 190px;
+        background-size: 150px;
+    }
+    .homefaq-container1{
+        padding-top: 0px;
+        width: 48%;
+    }
+    .homefaq-title{
+        text-align: left;
+        font-size: 40px;
+    }
+  }
+  @media screen and (min-width: 850px) and (max-width: 1000px){
+    .homefaq-main{
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;
+        padding-left: 40px;
+        padding-right: 40px;
+        padding-top: 40px;
+        padding-bottom: 100px;    
+        background-image: url('https://bydos.themejunction.net/wp-content/uploads/2025/01/h3-about-shape.png');
+        background-repeat: no-repeat;
+        background-position: left 25px bottom 260px;
+        background-size: 150px;
+    }
+    .homefaq-title{
+        text-align: left;
+        font-size: 40px;
+    }
+    .homefaq-container1{
+ 
+        padding-top: 0px;
+        width: 48%;
+    }
+  }
+  @media screen  and (min-width: 500px) and (max-width: 980px){
+    .homefaq-main{
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;
+        padding-left: 40px;
+        padding-right: 40px;
+        padding-top: 40px;
+        padding-bottom: 100px;    
+        background-image: url('https://bydos.themejunction.net/wp-content/uploads/2025/01/h3-about-shape.png');
+        background-repeat: no-repeat;
+        background-position: left 25px bottom 260px;
+        background-size: 150px;
+    }
+    .homefaq-title{
+        text-align: left;
+        font-size: 40px;
+    }
+    .homefaq-container1{
+        padding-top: 0px;
+        width: 100%;
+    }
+    .homefaq-container2{
+        padding-left: 0px;
+        padding-right: 0px;
+        width: 100%;
+    }
+    .homefaq{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+  }
+  @media screen and (max-width: 500px){
+    .homefaq-main{
+        max-width: 1420px;
+        overflow: hidden;
+        justify-self: center;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 40px;
+        padding-bottom: 100px;    
+        background-image: url('https://bydos.themejunction.net/wp-content/uploads/2025/01/h3-about-shape.png');
+        background-repeat: no-repeat;
+        background-position: left 25px bottom 260px;
+        background-size: 150px;
+    }
+    .homefaq-title{
+        text-align: left;
+        font-size: 32px;
+    }
+    .homefaq-container1{
+        padding-top: 0px;
+        width: 100%;
+    }
+    .homefaq-container2{
+        padding-left: 0px;
+        padding-right: 0px;
+        width: 100%;
+    }
+    .homefaq{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .homefaq-ques{
+   
+        margin: 0px;
+        font-size: 16px;
+        font-family: var(--tj-ff-heading-2);
+        font-weight: var(--tj-fw-medium);
+        background-color: var(--tj-color-common-white);
+        position: relative;
+        color: var(--tj-color-heading-primary);
+        width: 100%;
+        text-align: left;
+        /* padding: 20px 45px 20px 25px; */
+        border-radius: 10px;
+        z-index: 1;
+    }
+    .homefaq-txt {
+        opacity: 0;
+        margin-bottom: -15px;
+        /* display: none;  */
+        /* */ /* Keep it or remove it based on your needs (see below) */
+        max-height: 0;
+        padding: 0 20px 0;
+        transition: opacity 0.3s ease-in-out, max-height 0.4s ease-in-out, padding 0.3s ease-in-out;
+        overflow: hidden;
+        color: #57595C;
+        line-height: 1.5;font-family: "DM Sans";
+        font-size: 18px;
+        
+      }
+      
+      .homefaq-txt.active {
+        
+        /* max-height: 500px; */
+        border-top: 1px solid #E4E7EC;
+        color: #57595C;
+        line-height: 1.5;
+        margin-bottom: 0;
+        text-align: initial;
+        font-family: "DM Sans";
+        font-size: 18px;
+        opacity: 1;
+        padding: 20px 0px 0px;
+        max-height: 100%;
+      }
+    
+  }

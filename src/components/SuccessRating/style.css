@@ -1,0 +1,264 @@
+.main-successrating{
+   background: linear-gradient(to bottom, white 0%, white 50%, blue 50%, blue 100%);
+}
+.successrating-main{
+    max-width: 1420px;
+    overflow: hidden;
+    justify-self: center;
+    padding: 80px;
+    background: linear-gradient(to bottom, white 0%, white 50%, blue 50%, blue 100%);
+}
+.successrating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.succesrating-img {
+    max-width: 100%;
+    height: auto;
+    margin: 30px 0;
+    border-radius: 10px;
+    z-index: 1;
+    box-shadow: -20px -20px 0px #D3FF2E, 20px 20px 0px #F2F0F6;
+}
+.successrating-container1, .successrating-container2{
+    width: 48%;
+}
+.successrating-subtitle{
+    align-items: center;
+    /* gap: 7px; */
+    font-size: 16px;
+    line-height: 1;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    font-family: var(--tj-ff-body);
+    color: var(--tj-color-text-body);
+
+}
+.successrating-title{
+    font-size: 45px;
+    font-family: var(--tj-ff-heading-2);
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    margin-bottom: 0;
+    line-height: 1.2;
+    color: var(--tj-color-heading-primary);
+    margin-top: 0px;
+
+}
+.successrating-txt{
+    font-size: 18px;
+    font-family: var(--tj-ff-body);
+    color: #57595C;
+    line-height: 1.3;
+    /* margin-bottom: 15px; */
+}
+
+
+.progress, .progress2, .progress3{
+    width: 100%;
+    height: 15px;
+    background: rgb(199, 199, 199);
+    position: relative;
+    border-radius: 5px;
+}
+.progress .bar{
+    position: absolute;
+    width: 90%;
+    height: 15px;
+    background: #D3FF2E;
+    border-radius: 5px;
+    animation: bar 2s linear forwards;
+    align-content: center;
+}
+.progress1{
+    width: 100%;
+    height: 15px;
+    background: rgb(199, 199, 199);
+    position: relative;
+    border-radius: 5px;
+}
+
+.progress1 .bar,.progress3 .bar{
+    position: absolute;
+    width: 98%;
+    height: 15px;
+    background: #D3FF2E;
+    border-radius: 5px;
+    animation: bar 2s linear forwards;
+    align-content: center;
+}
+.progress2 .bar{
+    position: absolute;
+    width: 89%;
+    height: 15px;
+    background: #D3FF2E;
+    border-radius: 5px;
+    animation: bar 2s linear forwards;
+    align-content: center;
+}
+.progressbar{
+    font-size: 20px;
+    font-family: var(--tj-ff-body);
+
+}
+.progressbar2, .progressbar3{
+    padding-top: 10px;
+    font-size: 20px;
+    color: black;
+    font-family: var(--tj-ff-body);
+}
+ .progressbar4, .progressbar3{
+    padding-top: 10px;
+    font-size: 20px;
+    color: white;
+    font-family: var(--tj-ff-body);
+}
+.progressbar span{
+    text-align: right;
+}
+
+.progressbnt{
+    justify-content: center;
+    gap: 6px;
+    position: relative;
+    background-color: var(--tj-color-theme-primary);
+    font-size: 16px;
+    font-weight: var(--tj-fw-bold);
+    text-transform: uppercase;
+    border: 1px solid var(--tj-color-heading-primary);
+    border-radius: 10px;
+    padding: 19px 30px 17px;
+    text-align: center;
+    overflow: hidden;
+    transition: all 0.4s ease-in-out 0s;
+    line-height: 1;
+    z-index: 1;
+    margin-top: 40px;
+}
+.progress-icon{
+    rotate: 310deg;
+}
+
+@media screen and (max-width: 1400px){
+    .successrating-main{
+        padding: 80px 40px;
+    }
+    .successrating-title{
+        font-size: 40px;}
+    
+}
+@media screen and (min-width: 500px) and (max-width: 1000px){
+    .successrating-main{
+        padding: 80px 20px 80px 20px;
+    }
+    .successrating-main {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .successrating-title{
+        font-size: 40px;}
+    .successrating{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        width: 100%;
+    box-sizing: border-box;
+    }
+    .successrating-container1{
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        align-items: center;
+        width: 100%;
+    } 
+    .succesrating-img {
+        width: 100%;
+        object-fit: cover;
+        height: auto;
+        max-width: 100%;
+    height: auto;
+    display: block;
+        margin: 30px 0;
+        border-radius: 10px;
+        z-index: 1;
+        box-shadow: -20px -20px 0px #D3FF2E, 20px 20px 0px #F2F0F6;
+    }
+    .successrating-container2{
+        align-items: center;
+        width: 100%;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        box-sizing: border-box;
+    }
+    .progressbar4, .progressbar3{
+        padding-top: 10px;
+        font-size: 20px;
+        color: black;
+        font-family: var(--tj-ff-body);
+    }
+    
+}
+@media screen and (max-width: 500px){
+    .successrating-main{
+        padding: 0px 20px 80px 20px;
+    }
+    .successrating-main {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .successrating-title{
+        font-size: 32px;}
+    .successrating{
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        width: 100%;
+    box-sizing: border-box;
+    }
+    .successrating-container1{
+        /* display: flex;
+        justify-content: center;
+        align-content: center;
+        align-items: center; */
+        width: 100%;
+        margin: 20px;
+    } 
+    .succesrating-img {
+        width: 100%;
+        object-fit: cover;
+        height: auto;
+        max-width: 100%;
+    height: auto;
+    display: block;
+        margin: 0px 0;
+        border-radius: 10px;
+        z-index: 1;
+        box-shadow: none;
+    }
+    .successrating-container2{
+        align-items: center;
+        width: 100%;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        box-sizing: border-box;
+    }
+    .progressbar4, .progressbar3{
+        padding-top: 10px;
+        font-size: 20px;
+        color: black;
+        font-family: var(--tj-ff-body);
+    }
+    
+}
