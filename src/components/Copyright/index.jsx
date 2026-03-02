@@ -1,6 +1,8 @@
 import React from "react";
 import './style.css'
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
+import brlogo from '../../assets/brnew.png'
+
 
 function Copyright(params) {
     return(<>
@@ -13,8 +15,8 @@ function Copyright(params) {
                 </p>
             </div>
             <div className="copyright-inner2">
-                <img src='https://bydos.themejunction.net/wp-content/themes/bydos/assets/images/logo/primary-logo.png'
-                className="img-fluid cpyright-logo"/>
+                <img src={brlogo}               
+                 className="img-fluid cpyright-logo"/>
             </div>
             <div className="copyright-inner3">
                 <div className="">

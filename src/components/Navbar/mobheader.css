@@ -107,9 +107,13 @@ font-weight: var(--tj-fw-regular);
     align-items: center;
 }
 .mob-logo {
-    width: 120px;
-    height: auto;
+   
+    width: 80px;
+    height:80px;
+    margin-top: -15px;
+    margin-bottom: -20px;
 }
+
 .mobsidebar {
     position: fixed;
     top: 0px;

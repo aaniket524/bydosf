@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 function Clients(params) {
     const [clients, setClients] = useState([])
     const fetchData=async()=>{
-        const response = await axios.get('http://127.0.0.1:8000/api/clients/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/clients/')
         setClients(response.data)
     }
 
@@ -47,7 +47,7 @@ function Clients(params) {
                   viewport={{ once: false, amount: 0.2 }}
               
                     className='clients-logo' >
-                    <img src={`http://127.0.0.1:8000/${data.image}`}
+                    <img src={`https://aniket.pythonanywhere.com${data.image}`}
                     className='clients-logo-img img-fluid'/>
                 </motion.div>
                 ))}

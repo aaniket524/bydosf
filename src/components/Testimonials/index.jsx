@@ -7,7 +7,7 @@ import { motion } from 'framer-motion';
 function Testimonials(params) {
     const [testi, setTesti] = useState([])
     const fetchData = async()=>{
-        const response = await axios.get('http://127.0.0.1:8000/api/testimonails/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/testimonails/')
         setTesti(response.data)
         console.log(response.data)
     }
@@ -56,7 +56,7 @@ function Testimonials(params) {
                     {testi && testi.map((data, index)=>(
   <div className="testimonials-card" key={index}>
   <div className="testimonails-card-data">
-      <img src={`http://127.0.0.1:8000/${data.image}`}
+      <img src={`https://aniket.pythonanywhere.com${data.image}`}
       className='testimonal-img img-fluid'/>
       <p className="testimonial-txt">
       {data.desc}
@@ -78,12 +78,16 @@ function Testimonials(params) {
          </div>
       </span>
       <div className="testimonials-author">
-          <h5 className="testimonial-title">
+          <centre>
+            <h5 className="testimonial-title">
           {data.name}
           </h5>
-          <p className="testimonails-prof">
+          </centre>
+        <centre>
+              <p className="testimonails-prof">
           {data.prof}
           </p>
+          </centre>
       </div>
   </div>
   

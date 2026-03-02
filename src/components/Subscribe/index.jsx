@@ -17,7 +17,7 @@ function Subscribe(params) {
         e.preventDefault();
         try {
             console.log("Submitting form with data:", formData);
-            const response = await axios.post('http://192.168.1.4:8000/api/subscribe/', formData); 
+            const response = await axios.post('https://aniket.pythonanywhere.com/api/subscribe/', formData); 
             console.log('Success:', response.data);
             setSubmissionStatus('success');
             setFormData({ email: "",  agreeToTerms: false  }); // Reset the form

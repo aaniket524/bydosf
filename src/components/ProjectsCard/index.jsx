@@ -6,7 +6,7 @@ import axios from "axios";
 function ProjectsCard() {
     const [project, setProject] = useState([])
     const fetchData=async()=>{
-        const response = await axios.get('http://192.168.1.4:8000/api/projects/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/projects/')
         setProject(response.data)
     }
     useEffect(()=>{

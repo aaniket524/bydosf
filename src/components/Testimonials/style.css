@@ -104,6 +104,7 @@
     font-family: var(--tj-ff-heading-2);
     margin-bottom: 0px;
     text-transform: uppercase;
+    text-align: center  ;
 }
 .testimonails-prof{
     color: #57595C;

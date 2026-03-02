@@ -77,8 +77,8 @@ function ContactForm(params) {
             setError({}); // Clear previous errors
             try {
                 console.log("Submitting form with data:", formData);
-            //   const response = await axios.post('http://127.0.0.1:8000/api/contactform/', formData);
-              const response = await axios.post('http://192.168.1.4:8000/api/contactform/', formData); 
+            //   const response = await axios.post('https://aniket.pythonanywhere.com/api/contactform/', formData);
+              const response = await axios.post('https://aniket.pythonanywhere.com/api/contactform/', formData); 
               console.log('Success:', response.data);
               setSubmissionStatus('success');
               setFormData({ 
@@ -159,9 +159,15 @@ function ContactForm(params) {
             </div>
             </div>
             <div className="gogole">
-            <iframe src="https://maps.google.com/maps?width=100%25&amp;height=750&amp;hl=en&amp;q=New%20york+(My%20Business%20Name)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed">
-            </iframe>
-            </div>
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11712.37055102332!2d77.03973715573945!3d28.44249566230134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1866a021dca3%3A0x48747b8bb3b2100f!2sSector%2039%2C%20Gurugram%2C%20Haryana%20122003!5e1!3m2!1sen!2sin!4v1769327549569!5m2!1sen!2sin"
+  width="600"
+  height="450"
+  style={{ border: 0 }}
+  allowFullScreen
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+></iframe>            </div>
             <EssentialFaq/>
         </div>
        </div>

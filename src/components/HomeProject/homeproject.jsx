@@ -56,7 +56,7 @@ function HomeProjects(){
       };
 
       const fetchData = async()=>{
-        const response = await axios.get('http://127.0.0.1:8000/api/projects/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/projects/')
         setProject(response.data)
       }
 

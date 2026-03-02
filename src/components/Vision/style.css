@@ -2,7 +2,7 @@
     max-width: 1420px;
     overflow: hidden;
     margin: 0 auto;
-    justify-self: center
+    /* justify-self: center */
 }
 .vision-main{
     padding: 80px;

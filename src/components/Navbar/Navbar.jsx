@@ -4,6 +4,7 @@ import './style.css'
 import { Link, useNavigate } from "react-router-dom";
 import MobHeader from "./Mobheader";
 import { motion } from "framer-motion";
+import brlogo from '../../assets/brnew.png'
 
 function Navbar(params) {
     const navigate = useNavigate()
@@ -25,7 +26,7 @@ function Navbar(params) {
                     <Link to ='/'>
                   
                   <img 
-                    src="https://bydos.themejunction.net/wp-content/themes/bydos/assets/images/logo/primary-logo.png"
+                    src={brlogo}
 
                     className="logo-img img-fluid"/>
                       </Link>
@@ -36,7 +37,7 @@ function Navbar(params) {
                        <Link to='/'> <li className='innerheader-items'>Home</li></Link>
                        <Link to='/about'><li className='innerheader-items'>About</li></Link>
                        <Link to ='/services'><li className='innerheader-items'> Services</li></Link>
-                       <Link to ='/projects'><li className='innerheader-items'>Projects</li></Link>
+                       {/* <Link to ='/projects'><li className='innerheader-items'>Projects</li></Link> */}
                        <Link to='/blogs'>
                        <li className='innerheader-items'>Blogs</li></Link>
                       <Link to ='/contact-us'><li className='innerheader-items'>Contact Us</li></Link>
@@ -56,10 +57,10 @@ function Navbar(params) {
                     </div>
                     <div className="cs-no">
                         <div className="free-call">
-                        <p>Free Call</p>
+                        <p>Available Now</p>
                         </div>
                         <div className="call-no">
-                        <p>(+012) 3456 7890</p>
+                        <p>(+91) 9588574545</p>
                         </div>
                     </div>
                 </div>

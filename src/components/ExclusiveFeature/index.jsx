@@ -17,7 +17,7 @@ const inView = useInView(ref, { once: true });
     }
     const [feature, setFeature] = useState([])
         const fetchData=async()=>{
-        const response =  await axios.get('http://127.0.0.1:8000/api/homeabouts/')
+        const response =  await axios.get('https://aniket.pythonanywhere.com/api/homeabouts/')
             setFeature(response.data)
         }
         useEffect(()=>{
@@ -48,7 +48,7 @@ const inView = useInView(ref, { once: true });
             transition={{ duration: 1, ease: "easeInOut" }}
             exit={{ opacity: 0, }}
              className="ef-title">
-            Designing Digital Success
+            What We Offer
             </motion.h1>
 
             <div className="ef-cards">
@@ -68,7 +68,7 @@ const inView = useInView(ref, { once: true });
                     exit={{ opacity: 0, y: 20, ease:"easeInOut" }}
                     className="ef-card">
                         <div className="ef-card-main-img">
-                            <img src={`http://127.0.0.1:8000/${data.image}`}
+                            <img src={`https://aniket.pythonanywhere.com${data.image}`}
                             className="ef-image img-fluid"/>
                         </div>
                         <h3 className="ef-title-s">

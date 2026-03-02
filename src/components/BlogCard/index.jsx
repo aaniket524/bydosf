@@ -5,6 +5,7 @@ import { FaArrowRight, FaCalendar, FaComment, FaUser } from 'react-icons/fa';
 import Sidebar from './sidebar';
 import axios from 'axios';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import nomatch from '../../assets/nomatch.png'
 
 function BlogCard(params) {
     const navigate = useNavigate()
@@ -17,7 +18,7 @@ function BlogCard(params) {
     const fetchData=async()=>{
         try{
             setIsLoading(true)
-            const response = await axios.get('http://192.168.1.4:8000/api/blogs/')
+            const response = await axios.get('https://aniket.pythonanywhere.com/api/blogs/')
             setBlog(response.data)
             setFetchError(null);
         }catch (error) {
@@ -82,7 +83,8 @@ const filteredBlogs = blog.filter((data) => {
               
                 {isLoading?  (
           <div className='loading-screen'>
-            <h2>Loading blog posts...</h2>
+            <img src={nomatch} className='img-fluid blog-c-img'/>
+            {/* <h2>Loading blog posts...</h2> */}
           </div>
         ): fetchError ? (
             <div className='innnere'>
@@ -109,7 +111,7 @@ const filteredBlogs = blog.filter((data) => {
                 filteredBlogs.map((data, index)=>(
  <div className='innnere' key={index}>
  <div className='blogcard-image'>
-      <img src={`http://192.168.1.4:8000${data.image}`}
+      <img src={`https://aniket.pythonanywhere.com${data.image}`}
       className='img-fluid blog-c-img'/>
       <div className='blog-card--categ'>
           <button className='blog-categ-name'>

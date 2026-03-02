@@ -8,7 +8,7 @@ function Process(params) {
         work process
         </p>
         <h4 className='process-title'>
-        our design process
+        OUR DIGITAL GROWTH PROCESS
         </h4>
         <div className='process'>
             <div className='process-inner1'>
@@ -23,7 +23,7 @@ function Process(params) {
                     Ideation
                     </h4>
                     <p className='process-inner-text'>
-                    Pretium primis class lorem arcu ornare elite taciti ford phasellus decide tristique.
+We brainstorm powerful digital concepts aligned with your business goals, audience behavior, and market trends to create impactful digital marketing strategies that stand out.
                     </p>
                 </div>
             </div>
@@ -39,8 +39,7 @@ function Process(params) {
                     research
                     </h4>
                     <p className='process-inner-text'>
-                    Pretium primis class lorem arcu ornare elite taciti ford phasellus decide tristique.
-                    </p>
+                    Our team conducts deep market research, competitor analysis, keyword research, and audience insights to build data-backed campaigns with maximum ROI potential.</p>
                 </div>
             </div>
             <div className='process-inner3'>
@@ -55,8 +54,7 @@ function Process(params) {
                     design
                     </h4>
                     <p className='process-inner-text'>
-                    Pretium primis class lorem arcu ornare elite taciti ford phasellus decide tristique.
-                    </p>
+                    We craft conversion-focused UI/UX design, website creatives, branding assets, and marketing visuals that enhance user engagement and strengthen brand identity.</p>
                 </div>
             </div>
              <div className='process-inner4'>
@@ -72,8 +70,7 @@ function Process(params) {
 
                     </h4>
                     <p className='process-inner-text'>
-                    Pretium primis class lorem arcu ornare elite taciti ford phasellus decide tristique.
-                    </p>
+                    From SEO optimization and paid ad deployment to performance tracking, we execute and launch campaigns with precision—ensuring measurable growth and consistent results.</p>
                 </div>
             </div>
         </div>

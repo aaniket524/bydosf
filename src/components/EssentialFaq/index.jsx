@@ -17,7 +17,7 @@ function EssentialFaq({ customFaqData = null, customApi = null }) {
                 const response = await axios.get(customApi);
                 setFaq(response.data);
             } else {
-                const response = await axios.get('http://127.0.0.1:8000/api/homefaq/');
+                const response = await axios.get('https://aniket.pythonanywhere.com/api/homefaq/');
                 setFaq(response.data);
             }
         };

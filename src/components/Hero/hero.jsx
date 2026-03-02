@@ -23,13 +23,13 @@ function Hero(params) {
                 //   transition={{ duration: 2, repeat: Infinity, repeatType: "loop" }}
                 className="hero-content">
                     <span className="hero-subtitle">
-                        Unlock IT Potential
-                    </span>
+                    Empower Digital Innovation  
+                  </span>
                     <h1
                     
                     className="hero-title">
-                    future idea & technology solutions
-                    </h1>
+                     Create Seamless Experiences                    
+                     </h1>
                     <button className="hero-btn" onClick={handleClick}>
                         Get Started <FaArrowRight className="arr-icon"/>
                     </button>

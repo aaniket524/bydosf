@@ -1,0 +1,11 @@
+.privacypage{
+    padding: 40px 80px 80px 80px;
+
+}
+
+.privacypage-main{
+  max-width: 1420px;
+      font-family: var(--tj-ff-body);
+  overflow: hidden;
+  justify-self: center
+}

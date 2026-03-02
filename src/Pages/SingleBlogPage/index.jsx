@@ -34,7 +34,7 @@ function SingleBlogPage() {
     };
 
     try {
-      const response = await axios.post('http://192.168.1.4:8000/api/comments/create/', payload);
+      const response = await axios.post('https://aniket.pythonanywhere.com/api/comments/create/', payload);
       console.log("Comment submitted:", response.data);
       alert("Comment submitted successfully!");
       // Optionally clear form
@@ -51,7 +51,7 @@ function SingleBlogPage() {
 
   const fetchData = async () => {
     try {
-      const response = await axios.get(`http://192.168.1.4:8000/api/blogs/`);
+      const response = await axios.get(`https://aniket.pythonanywhere.com/api/blogs/`);
       const allPosts = response.data;
       const match = allPosts.find((item) => item.slug === slug);
       setBlog(match);
@@ -79,7 +79,7 @@ function SingleBlogPage() {
           <div className='singleblogcontainer1'>
             {/* ... Blog content and related posts ... */}
             <div className='blogcard-image'>
-            <img src={`http://192.168.1.4:8000/${blog.image}`}
+            <img src={`https://aniket.pythonanywhere.com${blog.image}`}
                className='img-fluid blog-c-img'/>
                <div className='blog-card--categ'>
                 <button className='blog-categ-name'>
@@ -153,7 +153,7 @@ function SingleBlogPage() {
                     {relatedPosts.map((data, index)=>(
                         <div className='sinnnere'  key={index}>
                                    <div className='sblogcard-image'>
-                                        <img src={`http://192.168.1.4:8000/${data.image}`} 
+                                        <img src={`https://aniket.pythonanywhere.com${data.image}`} 
                                         className='simg-fluid blog-c-img'/>
                                         <div className='sblog-card--categ'>
                                             <button className='sblog-categ-name'>

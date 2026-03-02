@@ -69,11 +69,10 @@ className="about-badge img-fluid" />
     // style={{overflow:'visible', whiteSpace:"wrap"}}
  
     >
-    Ensuring Your Digitally Peace of Mind
+    DELIVERING INNOVATIVE DIGITAL SOLUTIONS WITH CONFIDENCE
     </h1>
     <p className='about-para'>
-    Felis fen tortor duis ullamcorper ultrices integer arcu risus culis Iaculis aliquet luctus on odio elementum 
-    rutrum site pretium nostra interdum tincidunt vulputate mental ton pharetra ornare
+    At <b>BR Tech World</b>, we specialize in creating smart, scalable, and user-focused digital solutions that empower businesses to grow. Our team combines creativity, strategy, and technology to deliver seamless experiences, ensuring your brand connects with the right audience while achieving measurable results.
     </p>
    <div className='about-card1'>
 
@@ -83,10 +82,9 @@ className="about-badge img-fluid" />
         className='about-card-img img-fluid'/>
     </div>
     <div className='about-card-name'>
-        <p className='about-card-user'>Sonja Peterson, Founder
+        <p className='about-card-user'>Word form ou founder
         </p>
-        <p className='about-card-about'>Metus consectetuer habitasse nibhed dapib diam 
-        feugiat auctor curae lacinia eges</p>
+        <p className='about-card-about'>With years of expertise in digital innovation, Sonja leads BR Tech World with a focus on strategy, creativity, and client success. Her vision ensures every project drives real impact and brand growth.</p>
     </div>
 </div>
 
@@ -109,7 +107,7 @@ className="about-badge img-fluid" />
     className='img-fluid about-f-icon-1'/>
 </div>
 <div className='about-feature'>
-    <p className='about-feature-p'>Maximizing Efficiency
+    <p className='about-feature-p'>Enhancing User Experience
     </p>
 </div>
 </div>
@@ -121,7 +119,7 @@ className="about-badge img-fluid" />
     className='img-fluid about-f-icon-1'/>
 </div>
 <div className='about-feature'>
-    <p className='about-feature-p'>Maximizing Efficiency
+    <p className='about-feature-p'>Driving Digital Innovation
     </p>
 </div>
 </div>
@@ -131,7 +129,7 @@ className="about-badge img-fluid" />
     className='img-fluid about-f-icon-1'/>
 </div>
 <div className='about-feature'>
-    <p className='about-feature-p'>Maximizing Efficiency
+    <p className='about-feature-p'>Building Brand Trust
     </p>
 </div>
 </div>

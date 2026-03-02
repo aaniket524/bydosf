@@ -15,7 +15,7 @@ function ServiceSection({limit = null}){
 
     const fetchData = async () => {
     try {
-        const response = await axios.get('http://192.168.1.4:8000/api/services/');
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/services/');
         const allData = response.data;
         // const allData = limit ? response.data.slice(0, limit) : response.data;
         setService(allData);
@@ -64,10 +64,10 @@ function ServiceSection({limit = null}){
             our popular services
             </h1>
             <motion.div 
-  initial={{ opacity: 0 }}
+  initial={{ opacity: 0.2 }}
   whileInView={{ opacity: 1 }}
   transition={{ duration: 0.6 }}
-  viewport={{ once: false, amount: 0.1 }}
+  viewport={{ once: false, amount: 0.01 }}
             className="servicesection">
   {(limit ? visibleServices : service).map((data, index) => (
     <motion.div 
@@ -90,7 +90,7 @@ function ServiceSection({limit = null}){
     >
       <div className="service-main-image">
         <img 
-          src={`http://192.168.1.4:8000/${data.thumbnail_image}`} 
+          src={`https://aniket.pythonanywhere.com${data.thumbnail_image}`} 
           className="img-fluid service-main-img" 
         />
       </div>
@@ -98,7 +98,7 @@ function ServiceSection({limit = null}){
       <div className="service-main-content">
         <div className="service-main-icon">
           <img 
-            src={`http://192.168.1.4:8000/${data.icon_image}`} 
+            src={`https://aniket.pythonanywhere.com${data.icon_image}`} 
             className="img-fluid service-main-icon-img" 
           />
         </div>

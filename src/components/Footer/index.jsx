@@ -10,7 +10,7 @@ function Footer(params) {
     const [services, setServices] = useState([])
     const fetchData= async()=>{
         try {
-            const response = await axios.get('http://192.168.1.4:8000/api/blogs/');
+            const response = await axios.get('https://aniket.pythonanywhere.com/api/blogs/');
             setServices(response.data);
         } catch (error) {
             console.error('Error fetching data:', error);
@@ -54,8 +54,8 @@ function Footer(params) {
                             <Link to='/services/marketing'>
                             <li className='footermenu'>Marketing</li>
                             </Link>
-                            <Link to='/services/strategy'>
-                            <li className='footermenu'>Strategy</li>
+                            <Link to='/services/ppc'>
+                            <li className='footermenu'>PPC</li>
                             </Link>
                             <Link to='/services/development'>
                             <li className='footermenu'>Development</li>
@@ -74,7 +74,7 @@ function Footer(params) {
                     </div>
                     <div className='footer-details'>
                         <h5 className='footer-details-title'>Location:</h5>
-                        <p className="footer-details-subtitle">250 Modoc Alley Pocilo ID 83204, United States
+                        <p className="footer-details-subtitle">Sector 39, Gurgaon, HR
                         </p>
                     </div>
                    </div>
@@ -84,7 +84,7 @@ function Footer(params) {
                     </div>
                     <div className='footer-details'>
                         <h5 className='footer-details-title'>Phone No:</h5>
-                        <p className="footer-details-subtitle">(+012) 3456 7890
+                        <p className="footer-details-subtitle">(+91) 9588574545
                         </p>
                     </div>
                    </div>
@@ -94,7 +94,7 @@ function Footer(params) {
                     </div>
                     <div className='footer-details'>
                         <h5 className='footer-details-title'>Email Us:</h5>
-                        <p className="footer-details-subtitle">support@bydos.com
+                        <p className="footer-details-subtitle">info@brtechworld.com
                         </p>
                     </div>
                    </div>
@@ -108,7 +108,7 @@ function Footer(params) {
                     {services.map((data)=>(
                         <div className='gallery-inner' key={data.id}>
                        <Link to={`/blogs/${data.category.toLowerCase()}/${data.slug}`}>
-                       <img src={`http://192.168.1.4:8000/${data.image}`}
+                       <img src={`https://aniket.pythonanywhere.com${data.image}`}
                           alt={data.title}
                         className='gallry img-fluid'/></Link>
                     </div>

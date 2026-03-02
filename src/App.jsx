@@ -33,6 +33,8 @@ import SingleBlogPage from './Pages/SingleBlogPage'
 import ScrollToTop from './components/ScrollTop'
 import 'lenis/dist/lenis.css'
 import BlogCard from './components/BlogCard'
+import WhatsAppButton from './components/WhatsappButton'
+import PrivacyPolicy from './Pages/PrivacyPage'
 
 function App() {
 // console.log(App) npx vite --host
@@ -55,12 +57,16 @@ function App() {
       <Route path='/services/:slug' element={<SingleServicePage/>}/>
       <Route path="/projects/:category/:slug" element={<SingleProjectPage/>} />
       <Route path='/blogs/:category' element={<BlogCard/>}/>
+      <Route path='/privacy-policy' element={<PrivacyPolicy/>}/>
+
 
     </Routes>
+    
     
     <Subscribe/>
     <Footer/>
     <Copyright/>
+    <WhatsAppButton/>
     <ScrollToTop/>
 
     </>

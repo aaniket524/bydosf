@@ -28,8 +28,8 @@ function Achievements(params) {
                         <p className="achiement-subtitle">our achievement
                         </p>
                         <h3 className="achievements-title">
-                        our Solution Designed for the Success
-                        </h3>
+                       OUR SOLUTIONS DESIGNED FOR SUCCESS 
+                       </h3>
                         <div 
                        
                         className='achievments-counts'>
@@ -45,7 +45,7 @@ function Achievements(params) {
                                 }}
                             className='achievments-card'>
                                 <div className="counters">
-                                    <h1 className="a-count">20</h1>
+                                    <h1 className="a-count">5</h1>
                                 </div>
                                 <div className='count-title'>
                                     <p>Years<br/> of experience </p>
@@ -63,7 +63,7 @@ function Achievements(params) {
                                 }}
                             className='achievments-card'>
                                 <div className="counters">
-                                    <h1 className="a-count">2K</h1>
+                                    <h1 className="a-count">2K </h1>
                                 </div>
                                 <div className='count-title'>
                                     <p>Happy<br/> Global Clients</p>
@@ -81,7 +81,7 @@ function Achievements(params) {
                                 }}
                             className='achievments-card'>
                                 <div className="counters">
-                                    <h1 className="a-count">5K</h1>
+                                    <h1 className="a-count">3K</h1>
                                 </div>
                                 <div className='count-title'>
                                     <p>Simple<br/> Projects Done</p>
@@ -99,10 +99,10 @@ function Achievements(params) {
                             }}
                             className='achievments-card'>
                                 <div className="counters">
-                                    <h1 className="a-count">15</h1>
+                                    <h1 className="a-count">93</h1>
                                 </div>
                                 <div className='count-title'>
-                                    <p>Winning<br/> Global Rewards</p>
+                                    <p>International<br/> Projects</p>
                                 </div>
                             </motion.div>
                         </div>

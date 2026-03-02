@@ -21,7 +21,7 @@ function CounterSection(params) {
                     <h4 className="counter-title">
                         <CountUp
                         start={0}
-                        end={205}
+                        end={13}
                         duration={4}
                         delay={2}/>
                         
@@ -40,7 +40,7 @@ function CounterSection(params) {
                 <div className="counter-content">
                     <h4 className="counter-title"> <CountUp
                         start={2}
-                        end={18}
+                        end={3}
                         duration={4}
                         delay={2}/>K</h4>
                     <p className="counter-subtitle">Projects Done
@@ -57,7 +57,7 @@ function CounterSection(params) {
                 <div className="counter-content">
                     <h4 className="counter-title"> <CountUp
                         start={1}
-                        end={12}
+                        end={2}
                         duration={4}
                         delay={2}/>K</h4>
                     <p className="counter-subtitle">Happy clients 
@@ -74,10 +74,10 @@ function CounterSection(params) {
                 <div className="counter-content">
                     <h4 className="counter-title"> <CountUp
                         start={1}
-                        end={28}
+                        end={93}
                         duration={4}
                         delay={2}/></h4>
-                    <p className="counter-subtitle">Awards Win 
+                    <p className="counter-subtitle">International Projects 
                     </p>
                 </div>
             </div>

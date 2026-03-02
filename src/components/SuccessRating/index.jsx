@@ -41,12 +41,13 @@ function SuccessRating(params) {
                     <div className="successrating-content">
                         <p className="successrating-subtitle">success rating
                         </p>
-                        <h4 className="successrating-title">Elevate Your Project with Expertise
+                        <h4 className="successrating-title">
+                            Transform Your Business with BR Tech World
                         </h4>
                         <p className="successrating-txt">
-                        Consectetuer enim ads condimentum euismod consectetuer netus nostra neck dolor curabitur 
-                        mind in haces in tincidun ultrices metus congue sites other dolor look gravida torquent in tincidun ultrices metus congue sites other dolor look gravida torquent.
-                        </p>
+                       At BR Tech World, we deliver innovative digital solutions that help brands grow, engage, and lead in today’s competitive market. Our expertise blends strategy, creativity, and technology to build impactful digital experiences that drive real results.
+                       We build fast, scalable, and secure web and application solutions tailored to your business goals—turning ideas into powerful digital products.
+                       </p>
 
                         <h1 className="progressbar">Development <span className="num" data-val='70'> </span></h1>
                             <div className="progress">
@@ -55,7 +56,7 @@ function SuccessRating(params) {
                             <div className="progress1">
                                 <div className="bar"></div>
                             </div>
-                            <h1 className="progressbar3">Data Driven Strategies <span className="num" data-val='90'></span></h1>
+                            <h1 className="progressbar3">Design <span className="num" data-val='90'></span></h1>
                             <div className="progress2">
                                 <div className="bar"></div>
                             </div>

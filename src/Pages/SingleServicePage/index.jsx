@@ -18,7 +18,7 @@ function SingleServicePage(){
     const[activeIndex, setActiveIndex] = useState(2);
 
     const fetchData= async()=>{
-        const response = await axios.get('http://192.168.1.4:8000/api/services/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/services/')
         const allPosts = response.data
         setAllServices(allPosts)
         const match = allPosts.filter(item=>item.slug === slug)
@@ -108,7 +108,7 @@ function SingleServicePage(){
                         </h1>
                         <p className="service-p-p1" dangerouslySetInnerHTML={{__html:data.desc}}>
                             </p>
-                        <img src={`http://192.168.1.4:8000/${data.banner_image}`}
+                        <img src={`https://aniket.pythonanywhere.com${data.banner_image}`}
                         className="service-p-img1 img-fluid"/>
                         <div className="service-content" 
                     ></div>

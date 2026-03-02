@@ -2,7 +2,9 @@ import React, { useState } from "react";
 import './mobheader.css';
 import { Link, useNavigate } from "react-router-dom";
 import cross from '../../assets/cross-menu.svg';
-import menu from '../../assets/menu-alt.svg'
+import menu from '../../assets/menu-alt.svg';
+import brlogo from '../../assets/brnew.png';
+
 import { FaFacebook, FaInstagram, FaTwitter, FaYoutube } from "react-icons/fa";
 
 
@@ -40,7 +42,7 @@ function MobHeader(params) {
         <div className="mobheader-main">
             <div className="mobheader">
             <div className="mob-log">
-                <Link to='/' ><img src="https://bydos.themejunction.net/wp-content/themes/bydos/assets/images/logo/primary-logo.png"
+                <Link to='/' ><img src={brlogo}
                 className="mob-logo img-fluid" onClick={closeSidebar}/></Link>
             </div>
             <div className="mob-hamburger" onClick={toggleSidebar}>
@@ -54,7 +56,7 @@ function MobHeader(params) {
             </div>
             <div className="mobheader-cross">
             <div className="mob-log">
-                <img src="https://bydos.themejunction.net/wp-content/themes/bydos/assets/images/logo/primary-logo.png"
+                <img src={brlogo}
                 className="mob-logo img-fluid"/>
             </div>
             <div className="mob-hamburger">
@@ -65,7 +67,7 @@ function MobHeader(params) {
             <div className={`mobsidebar ${isSidebarOpen ? '' : 'open'}`}>
             <div className="mobheader2">
             <div className="mob-log">
-              <Link to='/'>  <img src="https://bydos.themejunction.net/wp-content/themes/bydos/assets/images/logo/primary-logo.png"
+              <Link to='/'>  <img src={brlogo}
                 className="mob-logo img-fluid" onClick={closeSidebar} /></Link>
             </div>
             <div className="mob-hamburger" onClick={toggleSidebar}>
@@ -86,7 +88,7 @@ function MobHeader(params) {
                 <Link to='/' onClick={closeSidebar}> <li className='mob-m-items'>Home</li></Link>
                 <Link to='/about' onClick={closeSidebar}><li className='mob-m-items'>About</li></Link>
                 <Link to ='/services' onClick={closeSidebar}><li className='mob-m-items'> Services</li></Link>
-                <Link to ='/projects' onClick={closeSidebar}><li className='mob-m-items'>Projects</li></Link>
+                {/* <Link to ='/projects' onClick={closeSidebar}><li className='mob-m-items'>Projects</li></Link> */}
                 <Link to='/blogs' onClick={closeSidebar}>
                 <li className='mob-m-items'>Blogs</li></Link>
                 <Link to ='/contact-us' onClick={closeSidebar}><li className='mob-m-items'>Contact Us</li></Link>
@@ -98,13 +100,13 @@ function MobHeader(params) {
             <div className="common-infor">
             <h3 className="mob-info">Information</h3>
             <p className="mobinfo">
-            support@bydos.com                    
+            info@brtechworld.com                    
             </p>
             <p className="mobinfo">
-            (+012) 3456 7890                   
+            (+91) - 9588574545                   
              </p>
             <p className="mobinfo">
-            Santa, United States                  
+            Sector 39, Gurgaon, HR                
             </p>
 
             </div>

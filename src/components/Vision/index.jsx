@@ -22,7 +22,7 @@ function Vision(params) {
                    exit={{ opacity: 0, x:-30 }}
                 className="vision-container1">
                     <div className="certified">
-                        <h4 className="certifieds">Certified Company</h4>
+                        <h4 className="certifieds">Our Mission</h4>
                     </div>
                     <div className="certi-icons">
                         <FaArrowRight className="certi-icon" onClick={handleClick}/>
@@ -35,7 +35,7 @@ function Vision(params) {
                  exit={{ opacity: 0, x:30 }}
                 className="vision-container2">
                 <div className="mission">
-                        <h4 className="missions">our vision & mission
+                        <h4 className="missions">Our VIsion 
                         </h4>
                     </div>
                     <div className="mission-icons">

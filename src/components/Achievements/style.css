@@ -1,7 +1,7 @@
 .main-achievements{
-    max-width: 1420px;
+    max-width: 100%;
     overflow: hidden;
-    justify-self: center;
+    /* justify-self: center; */
     margin: 0 auto;
     overflow: hidden;
     
@@ -65,7 +65,8 @@
     margin-bottom: 0;
     line-height: 1.2;
     color: #FFFFFF;
-    padding-inline-end: 10%;
+    padding-inline-end: 1%;
+    margin-bottom: 20px;
 }
 .achievments-counts{
     display: flex;

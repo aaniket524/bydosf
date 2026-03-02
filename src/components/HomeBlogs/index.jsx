@@ -10,7 +10,7 @@ function HomeBlogs() {
     const [blogs, setBlog]= useState([])
     const fetchData = async () => {
         try {
-          const response = await axios.get('http://192.168.1.4:8000/api/blogs/');
+          const response = await axios.get('https://aniket.pythonanywhere.com/api/blogs/');
           const blogsData = response.data.slice(0, 3);
           setBlog(blogsData);
         } catch (error) {
@@ -55,7 +55,7 @@ function HomeBlogs() {
                      className="blog-style-2" >
                     <div className="blog-image-wrapper">
                         <img
-                            src={`http://192.168.1.4:8000/${data.image}`}
+                            src={`https://aniket.pythonanywhere.com${data.image}`}
                             alt="blog"
                             className="blog-image"
                         />

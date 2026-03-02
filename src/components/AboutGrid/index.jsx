@@ -15,11 +15,13 @@ function AboutGrid(params) {
                         Crafting Marketing that Ignites Engagement & growth business sales
                         </h4>
                         <ul>
-                            <li>Building brands with purpose and passion
+                            <li>Strategic Digital Marketing Solutions
                             </li>
-                            <li> Mastering the Art of Conversion
+                            <li> Brand Building & Online Presence Growth
                             </li>
-                            <li>Creative solutions improve your business!
+                            <li>Conversion-Focused Lead Generation
+                            </li>
+                            <li>Data-Driven Growth & Performance Marketing
                             </li>
                         </ul>
                     </div>
@@ -33,12 +35,9 @@ function AboutGrid(params) {
                         </p>
                         <h4 className='aboutgrid-title-main'>
 
-                        unique strategy growth business sales
+                        Smart Digital Marketing Solutions
                         </h4>
-                        <p className='aboutgrid-para'>Dapien sem magna vel hendrerit dolars tellus arcu 
-                        porttitoy proin lectus ligula belits erate imperdiet dictum disclose dolor porttitor sem dictum condimentum integer 
-                        penatibus massa. Leo sit netus augue on ridiculus volutpat tincidunt molestie facilisist
-                        </p>
+                        <p className='aboutgrid-para'>At Brtech World, we are a performance-focused digital marketing agency helping brands grow through smart strategy, data-driven execution, and innovative technology. From SEO, social media marketing, PPC advertising, and content marketing to website development and branding, we create digital solutions that deliver measurable business results.</p>
                     </div>
                 </div>
             </div>

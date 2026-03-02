@@ -6,7 +6,7 @@ import axios from 'axios';
 function Team(params) {
     const [team, setTeam] = useState([])
     const fetchData = async()=>{
-        const response = await axios.get('http://127.0.0.1:8000/api/team/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/team/')
             setTeam(response.data)
         
     }
@@ -29,7 +29,7 @@ function Team(params) {
                         <div className='team-card' key={data.id}>
                         <div className='team-card-image'>
                         <div className="team-img-wrapper">
-                        <img src={`http://127.0.0.1:8000/${data.image}`}
+                        <img src={`https://aniket.pythonanywhere.com${data.image}`}
                         className='team-img img-fluid'/>
                         {/* Share Icon */}
                         <div className='share-wrapper'>

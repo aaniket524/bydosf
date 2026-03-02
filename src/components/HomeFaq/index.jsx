@@ -9,7 +9,7 @@ function HomeFaq(){
     const [faq, setFaq] = useState([])
 
     const fetchData=async()=>{
-        const response = await axios.get('http://127.0.0.1:8000/api/homefaq/')
+        const response = await axios.get('https://aniket.pythonanywhere.com/api/homefaq/')
         setFaq(response.data)
     }
     useEffect(()=>{

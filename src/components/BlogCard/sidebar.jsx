@@ -14,7 +14,7 @@ function Sidebar({ setQuery }) {
       };
       const fetchData = async () =>{
     try{
-            const response = await axios.get('http://192.168.1.4:8000/api/blogs')
+            const response = await axios.get('https://aniket.pythonanywhere.com/api/blogs')
             const maindata = response.data
             const shuffled = maindata.sort(()=> Math.random()-0.5)
             const relatedPosts = shuffled.slice(0, 3);
@@ -73,7 +73,7 @@ function Sidebar({ setQuery }) {
                 post.map((relatedPosts, index)=>(
                      <div className='tp-container' key={index}>
                      <div className='tp-img'>
-                         <img src={`http://192.168.1.4:8000/${relatedPosts.image}`}
+                         <img src={`https://aniket.pythonanywhere.com${relatedPosts.image}`}
                          className='img-fluid trending-image'/>
                      </div>
                      <div className='tp-content'>

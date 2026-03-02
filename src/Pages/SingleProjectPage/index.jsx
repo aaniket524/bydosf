@@ -7,7 +7,7 @@ function SingleProjectPage(){
     const [project, setProject] = useState([]);
     const fetchData= async()=>{
         try {
-            const response = await axios.get('http://192.168.1.4:8000/api/projects/');
+            const response = await axios.get('https://aniket.pythonanywhere.com/api/projects/');
             const projectSlug = slug.slug;
             const match = response.data.find(item => item.slug === projectSlug); 
             setProject(match);
